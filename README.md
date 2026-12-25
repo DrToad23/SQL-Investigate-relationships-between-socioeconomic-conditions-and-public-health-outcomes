@@ -1,0 +1,2 @@
+# SQL-Investigate-relationships-between-socioeconomic-conditions-and-public-health-outcomes
+This project integrates county-level public health estimates from the CDC PLACES 2024 release with socioeconomic estimates from the 2023 American Community Survey (ACS) 5-year dataset. PostgreSQL is used to store and analyze the integrated data; Python automates extraction, transformation, loading, validation, and chart generation.
